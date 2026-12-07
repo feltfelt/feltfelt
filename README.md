@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+競技プログラミングをしています。使用言語はC++ <br>
+link: https://atcoder.jp/users/GenenSeikatu
+
 <!--
 **feltfelt/feltfelt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
